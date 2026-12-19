@@ -1,0 +1,45 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1"><title>Thunderpaw • Drum Club</title>
+<style>
+@font-face{font-family:round;src:url(bold.ttf)}*{box-sizing:border-box}body{margin:0;background:#fff8e9;color:#271e1c;font: bold 16px system-ui}header,section,nav,button{display:flex;align-items:center;justify-content:center}header{justify-content:space-between;padding:24px 4%;font:32px round;letter-spacing:-1px}section{gap:10px}input{accent-color:#29201c;width:105px;cursor:pointer}button{font:inherit;color:inherit;cursor:pointer;background:none;border:none;touch-action:manipulation;user-select:none}main{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:calc(100svh - 102px);padding:0 2% 5vh}#art{width:min(760px,100%,91vh);overflow:visible}nav{gap:6px;margin:18px 0 26px}nav button{padding:10px 20px;border-radius:30px;font-size:15px}nav button[aria-pressed=true]{background:#281f1c;color:white}nav button:hover{box-shadow:inset 0 0 0 2px #281f1c}
+#pads{width:min(100%,1050px);display:grid;grid-template-columns:repeat(8,1fr);gap:12px}.pad{flex-direction:column;gap:8px;border:2.5px solid;border-radius:17px;background:#fffefa;box-shadow:0 5px #281f1c;height:105px;font-size:14px;padding:0 2px}.pad b{font:32px round}.pad:hover{background:#ffe7b9}.pad.hit,.pad:active{transform:translateY(5px);background:#ffac4d;box-shadow:none}#space{margin-top:24px;width:245px;height:52px;flex-direction:row;gap:16px;background:#ffbb5c}#space b{font:18px round}#space.hit{background:#ff9351}
+@media(max-width:850px){#pads{grid-template-columns:repeat(4,1fr);gap:12px 8px}.pad{height:77px;font-size:13px;gap:3px}.pad b{font-size:25px}header{font-size:24px}input{width:66px}nav{gap:0}nav button{font-size:13px;padding:9px 7px}#art{margin:15px 0}main{padding-inline:3%}}
+@media(max-width:390px){nav button{padding-inline:5px;font-size:12px}.pad{font-size:12px}}
+</style>
+<header><section><svg width="36" height="36" viewBox="0 0 40 40" fill="#281f1c" transform="rotate(-14)"><ellipse cx="5" cy="16" rx="4" ry="6"/><ellipse cx="15" cy="8" rx="4.6" ry="6.6"/><ellipse cx="26" cy="8" rx="4.6" ry="6.6"/><ellipse cx="35" cy="17" rx="4" ry="6"/><path d="M6 30Q20 4 34 30Q37 41 21 36Q3 41 6 30"/></svg>Thunderpaw</section><section><button id=mute aria-label="Mute"><svg width="24" height="24" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"><path d="M2 9H6L12 4V20L6 15H2Z" fill="currentColor"/><path id=waves d="M16 8Q20 12 16 16M19 5Q26 12 19 19"/></svg></button><input id=vol type=range aria-label=Volume value=80></section></header>
+<main>
+<svg id=art viewBox="0 0 760 390" fill="#ffa949" stroke="#271e1c" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" aria-label="Orange tabby with two red taiko drums">
+<ellipse cx="380" cy="357" rx="294" ry="19" stroke="none" fill="#efdcbf"/>
+<defs>
+<g id=side>
+<path fill="#ffbf35" d="M127 96L147 51L177 59L152 84L176 85L119 134L145 98Z"/>
+<path d="M84 161L62 149M83 180L48 178M91 199L69 206"/>
+<path fill="#ffcf4a" stroke-width="4" d="M213 119Q215 137 230 139Q215 141 213 159Q210 141 196 139Q210 136 213 119Z"/>
+<g transform="rotate(9 236 282)">
+<path fill="#c53e30" d="M112 236Q98 293 127 337C149 375 323 375 346 337Q372 284 360 236Z"/>
+<path fill="#f25a3e" stroke="none" d="M135 261Q137 322 166 342Q249 362 305 338L320 262Z"/>
+<path fill="#392929" d="M119 321C149 361 320 361 353 321L348 339C319 380 150 380 125 339Z"/>
+<path fill="#392929" d="M110 222L110 246C114 303 360 303 362 246L362 222Z"/>
+<ellipse cx="236" cy="222" rx="126" ry="43" fill="#ffdc9e"/>
+<ellipse cx="236" cy="220" rx="112" ry="33" fill="#fff3d4" stroke-width="3"/>
+<path d="M124 256Q236 304 348 256M143 344Q236 378 329 344" stroke="#ffcf74" stroke-dasharray="1 22" stroke-width="7"/>
+<path d="M157 289L160 320M171 296L173 310" stroke="#ff9770"/>
+<circle cx="236" cy="320" r="18" fill="#ffbc48"/><path d="M236 310V321" stroke-width="9"/><circle cx="236" cy="330" r="11" fill="none"/>
+</g></g>
+<g id=arm><path d="M272 193L171 100Q164 89 176 83Q182 81 189 88L291 175Z" fill="#ffcf84"/><path d="M315 193Q291 135 254 148Q223 159 239 190Q245 204 263 205Q292 220 315 193" fill="#fffaf0"/><path d="M239 186Q237 174 249 172M248 197Q243 184 256 183" stroke-width="3"/></g>
+</defs>
+<path fill="#ef4938" d="M470 101Q517 27 608 28L584 47L611 58Q545 53 470 101M474 100Q566 65 609 137L580 123L571 145Q541 99 474 100"/>
+<path d="M259 133Q254 87 276 20Q283 6 341 49Q382 37 424 49Q477 7 485 22Q503 74 501 131Q521 170 495 201L472 302H285L268 201Q244 176 259 133Z"/>
+<path fill="#ff927b" stroke-width="3" d="M278 74L286 39L319 63ZM446 63L475 39L483 74Z"/>
+<path fill="#d87328" stroke="none" d="M345 51Q354 97 364 46L374 44Q384 108 392 45L403 47Q411 88 420 51Q383 39 345 51M256 131L283 141L255 145M255 155L283 162L256 169M505 131L477 141L506 145M506 155L477 162L505 169"/>
+<path fill="#fffaf0" stroke="none" d="M297 214Q323 166 349 149Q382 132 411 149Q457 178 467 237L450 295H310Z"/>
+<path fill="#ed4938" d="M259 84Q380 51 501 84L504 108Q380 78 256 108Z"/>
+<path d="M312 119L337 129M449 119L423 129" stroke-width="7"/>
+<g fill="#271e1c"><ellipse cx="328" cy="137" rx="6" ry="9"/><ellipse cx="432" cy="137" rx="6" ry="9"/></g>
+<path d="M365 154Q371 166 380 154Q389 166 395 154" fill="none"/><ellipse id=mouth cx="380" cy="164" rx="13" ry="14" fill="#ff8482" visibility="hidden"/>
+<path stroke="#fa8260" stroke-width="10" d="M300 155H314M446 155H460"/>
+<use href="#side"/><use href="#side" transform="translate(760) scale(-1 1)"/>
+<g id=left><use href="#arm"/></g><g transform="translate(760) scale(-1 1)"><g id=right><use href="#arm"/></g></g>
+</svg>
+<nav aria-label="Drum kits"></nav><div id=pads></div>
+<button class=pad id=space><b>SPACE</b> Meow</button>
+</main><script src="play.js"></script></html>
